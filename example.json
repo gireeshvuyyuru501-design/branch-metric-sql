@@ -1,0 +1,26 @@
+{
+  "question": "Which branches have declining revenue?",
+  "branches": [
+    [
+      "Houston",
+      100,
+      65,
+      120,
+      50
+    ],
+    [
+      "Austin",
+      80,
+      50,
+      90,
+      55
+    ],
+    [
+      "Dallas",
+      75,
+      48,
+      60,
+      50
+    ]
+  ]
+}
